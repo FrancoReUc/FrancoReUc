@@ -8,16 +8,24 @@ I build robot systems that go from simulation to a running pipeline: learning, p
 
 [LinkedIn](https://www.linkedin.com/in/franco-reque-ucancial-85332816b)
 
-## Projects
+## Featured: a humanoid carrying a tote through a warehouse
+
+<a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/carry_zigzag.gif" width="100%" alt="Zigzag route: SONIC alone and with the correction"></a>
+
+Unitree G1 in simulation. NVIDIA SONIC does the walking, LiDAR and camera drive the navigation, and a correction network trained with PPO in Isaac Lab helps with the load. The tote is a physical body, so it can fall.
+
+| Zigzag route, 6 random layouts per load | SONIC alone | With the correction |
+|---|---|---|
+| 7 kg: reached the goal | 0 of 6 | 4 of 6 |
+| All loads, 3 to 9 kg | 10 of 24 | 15 of 24 |
+
+<a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/carry_10kg.gif" width="100%" alt="10 kg tote with and without the correction, one picked episode"></a>
+
+**[Code, method and limitations](https://github.com/FrancoReUc/humanoid-tote-carry-ros2)** · Isaac Lab · MuJoCo · ROS 2 · PPO
+
+## More projects
 
 <table>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/carry_zigzag.gif" width="100%" alt="Humanoid carrying a tote through a warehouse"></a>
-<br><b><a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2">Humanoid carrying a tote through a warehouse</a></b><br>
-Unitree G1: NVIDIA SONIC walks, LiDAR and camera navigate, and a PPO correction helps with the load. With a 7 kg tote it reached the goal in 4 of 6 runs, against 0 of 6 without the correction. Isaac Lab, MuJoCo, ROS 2.
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/FrancoReUc/ur5e-mujoco-dr-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/ur5e-mujoco-dr-ros2/HEAD/outputs/m4_rgbd_rollout.gif" width="100%" alt="UR5e pick-and-place from a camera"></a>
