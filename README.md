@@ -12,6 +12,13 @@ I build robot systems that go from simulation to a running pipeline: learning, p
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/carry_zigzag.gif" width="100%" alt="Humanoid carrying a tote through a warehouse"></a>
+<br><b><a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2">Humanoid carrying a tote through a warehouse</a></b><br>
+Unitree G1: NVIDIA SONIC walks, LiDAR and camera navigate, and a PPO correction helps with the load. With a 7 kg tote it reached the goal in 4 of 6 runs, against 0 of 6 without the correction. Isaac Lab, MuJoCo, ROS 2.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/FrancoReUc/ur5e-mujoco-dr-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/ur5e-mujoco-dr-ros2/HEAD/outputs/m4_rgbd_rollout.gif" width="100%" alt="UR5e pick-and-place from a camera"></a>
 <br><b><a href="https://github.com/FrancoReUc/ur5e-mujoco-dr-ros2">UR5e pick-and-place from a camera</a></b><br>
