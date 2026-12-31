@@ -8,7 +8,20 @@ I build robot systems that go from simulation to a running pipeline: learning, p
 
 [LinkedIn](https://www.linkedin.com/in/franco-reque-ucancial-85332816b)
 
-## Featured: a humanoid carrying a tote through a warehouse
+## Featured: a humanoid takes a crate from a shelf and delivers it
+
+<a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2/tree/main/shelf_chain"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/shelf_chain.gif" width="100%" alt="G1 picking a 6 kg crate from a shelf and carrying it to a table"></a>
+
+A Unitree G1 walks to a shelf, grasps a loose crate with its fingers, carries it about 13 m in a zigzag between obstacles and puts it down on a table. A depth camera in the head finds the crate, and NVIDIA SONIC does the walking. Simulation only; the clip shows one successful run with 6 kg.
+
+| 96 random situations, not used for tuning | Crate standing on the table |
+|---|---|
+| 1 to 4 kg | 65 of 72 |
+| 6 kg | 20 of 24 |
+
+**[Code, method and limitations](https://github.com/FrancoReUc/humanoid-tote-carry-ros2/tree/main/shelf_chain)** · MuJoCo · Isaac Lab · PPO
+
+## The same robot carrying a tote through a warehouse
 
 <a href="https://github.com/FrancoReUc/humanoid-tote-carry-ros2"><img src="https://raw.githubusercontent.com/FrancoReUc/humanoid-tote-carry-ros2/HEAD/docs/carry_zigzag.gif" width="100%" alt="Zigzag route: SONIC alone and with the correction"></a>
 
